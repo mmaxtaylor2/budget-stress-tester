@@ -1,0 +1,27 @@
+{
+  "company_name": "Acme Corp",
+  "fiscal_year": 2025,
+  "revenue_drivers": {
+    "starting_customers": 500,
+    "new_customers_per_month": 25,
+    "churn_rate_monthly": 0.02,
+    "avg_revenue_per_customer": 1200,
+    "price_increase_pct": 0.03
+  },
+  "cost_drivers": {
+    "headcount": 45,
+    "avg_salary": 95000,
+    "benefits_pct": 0.25,
+    "cogs_pct_revenue": 0.35,
+    "sm_pct_revenue": 0.18,
+    "rd_pct_revenue": 0.12,
+    "ga_pct_revenue": 0.08,
+    "rent_monthly": 25000,
+    "other_opex_monthly": 15000
+  },
+  "working_capital": {
+    "days_receivable": 45,
+    "days_payable": 30,
+    "capex_annual": 150000
+  }
+}
