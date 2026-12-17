@@ -10,6 +10,13 @@ Builds a full annual budget from operational drivers and automatically stress te
 - Generates Base, Bull, and Bear case scenarios side by side for leadership presentations
 - Exports full P&L, stress test results, and scenario comparison as CSV
 
+## Results at a Glance
+
+![Driver sensitivity tornado](assets/sensitivity_tornado.svg)
+
+- Using the sample Acme Corp budget, **headcount and average salary** are the biggest EBITDA levers: a 20% move swings annual EBITDA by about **$1.07M**
+- COGS % and revenue per customer come next; churn and price increases barely move the result at ±20%
+
 ## Why It Matters
 Most budget models just track numbers. This tool builds the budget from operational drivers and then automatically pressure tests every assumption — so before you walk into a board meeting you already know which inputs could blow up the forecast and by how much. That is the difference between a budget and a decision-ready financial plan.
 
