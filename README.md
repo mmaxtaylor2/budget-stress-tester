@@ -2,6 +2,8 @@
 
 **Skills:** Python (pandas, NumPy, Plotly) · Streamlit · driver-based budgeting · sensitivity analysis
 
+**Keywords:** Annual budgeting · Driver-based planning · Sensitivity analysis · Scenario analysis · Financial planning
+
 I wanted to know which budget assumption matters most before anyone presents the budget. The app builds a 12-month P&L from operating drivers (customers, churn, pricing, headcount, cost ratios), then moves each of 8 assumptions from −30% to +30% and ranks them by how much they move EBITDA.
 
 ![Driver sensitivity tornado](assets/sensitivity_tornado.svg)
